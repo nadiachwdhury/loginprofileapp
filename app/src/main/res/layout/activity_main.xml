@@ -1,0 +1,91 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@mipmap/ic_launcher"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:text="Welcome Back!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_below="@id/logo"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Username -->
+    <EditText
+        android:id="@+id/etUsername"
+        android:hint="Username"
+        android:layout_width="match_parent"
+        android:layout_below="@id/title"/>
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_width="match_parent"
+        android:layout_below="@id/etUsername"/>
+
+    <!-- Forgot Password -->
+    <TextView
+        android:id="@+id/tvForgot"
+        android:text="Forgot Password?"
+        android:layout_below="@id/etPassword"
+        android:layout_alignParentEnd="true"/>
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="Login"
+        android:layout_below="@id/tvForgot"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- ProgressBar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_centerInParent="true"
+        android:visibility="gone"/>
+
+    <!-- Profile Card -->
+    <LinearLayout
+        android:id="@+id/profileCard"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@mipmap/ic_launcher"
+            android:layout_gravity="center"/>
+
+        <TextView
+            android:text="John Doe"
+            android:textSize="18sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="john@email.com"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="Android Developer"
+            android:gravity="center"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:text="Logout"/>
+    </LinearLayout>
+
+</RelativeLayout>
